@@ -1,19 +1,20 @@
 # Kickoff
 
-Separate repositories for each project
+Define the initial requirements and parameters of the Time Logger System.
 
 ## Dictionary
 
-- User:
-- Admin:
-- Project:
-- Work unit:
-- Work hours:
-- Authentication:
-- Backend:
-- Frontend:
-- Report:
-- Department:
+- **User**: The person that will use the project's product and services.
+- **Admin**: Special User who organises the projects by creating new ones and assigning Users to them.
+- **Project**: Planned work which is done by a specific group of people.
+- **Work Unit**: A unit of work recorded on a Project by a User.
+- **Work hours**: Synonym for Work Unit.
+- **Logged hours**: Synonym for Work Unit.
+- **Authentication**: The process or action of verifying the identity of a user or a process.
+- **Backend**: Part of the system that is not directly accessed by the User, responsible for authentication and data manipulation.
+- **Frontend**: Part of the system that is directly accessed by the User. On the Frontend, Users can log their working ours and Admins can query the worked hours for each project.
+- **Report**: An account given of a particular matter, in the scope of this system it refers to the list of hours worked by Users on a given Project.
+- **Department**: A division of a larger organisation, dealing with a specific area of activity.
 
 ## Requirements
 
@@ -79,6 +80,8 @@ WorkUnit
 ```
 
 ## Meeting notes
+
+Separate repositories for each project
 
 Authentication:
 
